@@ -17,7 +17,7 @@ flate2 = "1.1.11"
 fs-utils = { path = "../fs-utils" }
 headers = "0.4.2"
 progress-read = { path = "../progress-read" }
-tar = "0.4.46"
+tar = "0.4.47"
 tee = "0.1"
 thiserror = "2.0.21"
 verbatim = "0.1.1"
