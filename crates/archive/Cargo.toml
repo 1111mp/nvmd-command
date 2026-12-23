@@ -19,10 +19,10 @@ headers = "0.4.2"
 progress-read = { path = "../progress-read" }
 tar = "0.4.47"
 tee = "0.1"
-thiserror = "2.0.21"
+thiserror = "2.0.22"
 verbatim = "0.1.1"
 zip = {
-  version = "9.10.0",
+  version = "9.10.1",
   default-features = false,
   features = [
     "bzip2",
